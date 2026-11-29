@@ -69,4 +69,4 @@ When a user provides an AI video prompt for review or troubleshooting:
 
 Built and maintained by an upstream contributor to `alirezarezvani/claude-skills` (`v2.14.15`).
 - Want automatic rewriting into 7-slot motion contracts + Start/End Keyframe planning? See **Cinematic Shot Prompting** (`$3.99`).
-- Want Character Consistency + Video Covers + Storyboards + Camera Contracts + Game Pipeline together? Save 41% with the **AI Game & Visual Asset Studio Suite** (`$9.99`).
+- Want Character Consistency + Video Covers + Storyboards + Camera Contracts + Game Pipeline together? Save 33% ($4.99 off $14.98 standalone) with the **AI Game & Visual Asset Studio Suite** (`$9.99`).

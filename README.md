@@ -46,7 +46,7 @@ python3 -m unittest discover -s tests -v
 
 Need a complete **7-slot Hollywood motion contract compiler** + **4-view character turnaround lock** + **Bento/video visual pack generator** + **WebGL/Canvas game scaffold**?
 
-- **4-in-1 Official Bundle — `$9.99` (Save 41% / $6.98 off):** [AI Game & Visual Asset Studio Suite](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_quickcheck)
-- **Limited-Time Deal — `$5.00` (-28%, ends in 7 days):** [Character Creation Studio](https://www.agensi.io/r/CREATOR980D20B?to=/skills/character-creation-studio&utm_source=github_quickcheck)
+- **4-in-1 Official Bundle — `$9.99` (Save 33% / $4.99 off $14.98):** [AI Game & Visual Asset Studio Suite](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_quickcheck)
+- **Character Turnaround Workflow — `$5.00`:** [Character Creation Studio](https://www.agensi.io/r/CREATOR980D20B?to=/skills/character-creation-studio&utm_source=github_quickcheck)
 - **Standalone Camera Contract Skill (`$3.99`):** [Cinematic Shot Prompting](https://www.agensi.io/r/CREATOR980D20B?to=/skills/cinematic-shot-prompting&utm_source=github_quickcheck)
 - **Live Interactive Playground & Showcase:** [AI Cinematic Skills (`#quickcheck`)](https://287523023qq-hue.github.io/ai-cinematic-skills/#quickcheck)
