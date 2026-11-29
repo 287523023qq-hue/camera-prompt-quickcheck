@@ -1,0 +1,42 @@
+{
+  "manifest_version": 3,
+  "name": "ShotGuard — AI Video Prompt Copilot",
+  "short_name": "ShotGuard",
+  "version": "1.1.0",
+  "description": "Catch camera drift, 2D zoom traps & multi-axis bugs in Kling, Jimeng, Runway, Sora, Veo & ChatGPT prompts—with 1-click safe rewrite.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "ShotGuard — Camera Prompt QuickCheck",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://app.klingai.com/*",
+        "https://klingai.com/*",
+        "https://*.klingai.com/*",
+        "https://klingai.kuaishou.com/*",
+        "https://jimeng.jianying.com/*",
+        "https://dreamina.capcut.com/*",
+        "https://app.runwayml.com/*",
+        "https://sora.com/*",
+        "https://sora.chatgpt.com/*",
+        "https://labs.google/*",
+        "https://gemini.google.com/*",
+        "https://chatgpt.com/*",
+        "https://claude.ai/*"
+      ],
+      "js": ["shotguard-core.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}

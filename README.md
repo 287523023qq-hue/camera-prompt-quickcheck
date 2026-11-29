@@ -8,9 +8,12 @@
 
 Stop burning $0.50–$2.00 per failed generation clip because `"zoom in dramatically cinematic"` causes background rubber-banding or horizon drift.
 
-> **Install free on Agensi (one-click, verified):** **[Camera Prompt QuickCheck on Agensi →](https://www.agensi.io/r/CREATOR980D20B?to=/skills/camera-prompt-quickcheck&utm_source=github_quickcheck)**
->
-> **Try it live in your browser (zero install):** **[Interactive Camera Prompt QuickCheck Playground →](https://287523023qq-hue.github.io/ai-cinematic-skills/#quickcheck)**
+> **Install Chrome Copilot (`ShotGuard`) or Tampermonkey Script (no Python/CLI needed):**
+> Works directly inside **Kling (`klingai.com`), Jimeng (`jimeng.jianying.com`), Runway, Sora, Veo/Gemini & ChatGPT** — audits your prompt live and injects a `100/100` safe rewrite with 1 click:
+> - **Chrome / Edge Extension (`.zip`)**: [Download `shotguard-chrome-extension.zip` (Releases)](https://github.com/287523023qq-hue/camera-prompt-quickcheck/releases/latest)
+> - **1-Click Tampermonkey Userscript**: [`userscript/shotguard.user.js`](https://raw.githubusercontent.com/287523023qq-hue/camera-prompt-quickcheck/main/userscript/shotguard.user.js)
+> - **Install free on Agensi (Agent Skill):** **[Camera Prompt QuickCheck on Agensi →](https://www.agensi.io/r/CREATOR980D20B?to=/skills/camera-prompt-quickcheck&utm_source=github_quickcheck)**
+> - **Try it live in your browser (zero install):** **[Interactive Camera Prompt QuickCheck Playground →](https://287523023qq-hue.github.io/ai-cinematic-skills/#quickcheck)**
 
 ## What It Catches (`C01`–`C06`)
 
