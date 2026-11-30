@@ -13,11 +13,13 @@ EXT = ROOT / "extension"
 ICONS = EXT / "icons"
 USERSCRIPT_DIR = ROOT / "userscript"
 
-USERSCRIPT_HEADER = """// ==UserScript==
+USERSCRIPT_HEADER_TEMPLATE = """// ==UserScript==
 // @name         ShotGuard — AI Video Prompt Copilot (Kling / Jimeng / Runway / Veo / Sora)
 // @name:zh-CN   ShotGuard — 可灵/即梦/Runway/Veo 防废片运镜体检与一键改写插件
 // @namespace    https://github.com/287523023qq-hue/camera-prompt-quickcheck
-// @version      1.1.0
+// @homepageURL  https://287523023qq-hue.github.io/ai-cinematic-skills/
+// @supportURL   https://github.com/287523023qq-hue/camera-prompt-quickcheck/issues
+// @version      {version}
 // @description  5ms deterministic camera physics linter (C01-C06) + 1-click safe rewrite directly inside Kling, Jimeng, Runway, Sora, Veo, ChatGPT & Claude.
 // @author       Guopeng (creator-980)
 // @match        https://app.klingai.com/*
@@ -99,6 +101,7 @@ def main() -> None:
     manifest = json.loads((EXT / "manifest.json").read_text(encoding="utf-8"))
     assert manifest["manifest_version"] == 3
 
+    version = manifest["version"]
     ICONS.mkdir(parents=True, exist_ok=True)
     for sz in (16, 48, 128):
         (ICONS / f"icon{sz}.png").write_bytes(render_icon(sz))
@@ -106,18 +109,28 @@ def main() -> None:
     USERSCRIPT_DIR.mkdir(parents=True, exist_ok=True)
     core_js = (EXT / "shotguard-core.js").read_text(encoding="utf-8")
     content_js = (EXT / "content.js").read_text(encoding="utf-8")
+    userscript_header = USERSCRIPT_HEADER_TEMPLATE.format(version=version)
     userscript_out = USERSCRIPT_DIR / "shotguard.user.js"
-    userscript_out.write_text(f"{USERSCRIPT_HEADER}\n{core_js}\n{content_js}", encoding="utf-8")
+    userscript_out.write_text(f"{userscript_header}\n{core_js}\n{content_js}", encoding="utf-8")
 
+    # GitHub Release zip (contains top-level folder for unpacked extraction)
     zip_path = ROOT / "shotguard-chrome-extension.zip"
     with zipfile.ZipFile(zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
         for p in sorted(EXT.rglob("*")):
             if p.is_file() and ".DS_Store" not in p.name:
                 zf.write(p, arcname=f"shotguard-extension/{p.relative_to(EXT)}")
 
+    # Chrome Web Store zip (manifest.json MUST live directly at archive root)
+    cws_zip_path = ROOT / f"shotguard-chrome-webstore-v{version}.zip"
+    with zipfile.ZipFile(cws_zip_path, "w", compression=zipfile.ZIP_DEFLATED) as zf:
+        for p in sorted(EXT.rglob("*")):
+            if p.is_file() and ".DS_Store" not in p.name:
+                zf.write(p, arcname=str(p.relative_to(EXT)))
+
     print("BUILT_ICONS:", [f"icon{s}.png" for s in (16, 48, 128)])
     print("BUILT_USERSCRIPT:", userscript_out, userscript_out.stat().st_size)
     print("BUILT_ZIP:", zip_path, zip_path.stat().st_size)
+    print("BUILT_CWS_ZIP:", cws_zip_path, cws_zip_path.stat().st_size)
 
 
 if __name__ == "__main__":

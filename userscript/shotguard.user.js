@@ -2,7 +2,9 @@
 // @name         ShotGuard — AI Video Prompt Copilot (Kling / Jimeng / Runway / Veo / Sora)
 // @name:zh-CN   ShotGuard — 可灵/即梦/Runway/Veo 防废片运镜体检与一键改写插件
 // @namespace    https://github.com/287523023qq-hue/camera-prompt-quickcheck
-// @version      1.1.0
+// @homepageURL  https://287523023qq-hue.github.io/ai-cinematic-skills/
+// @supportURL   https://github.com/287523023qq-hue/camera-prompt-quickcheck/issues
+// @version      1.2.0
 // @description  5ms deterministic camera physics linter (C01-C06) + 1-click safe rewrite directly inside Kling, Jimeng, Runway, Sora, Veo, ChatGPT & Claude.
 // @author       Guopeng (creator-980)
 // @match        https://app.klingai.com/*
@@ -611,9 +613,9 @@
   const upsell = document.createElement("div");
   upsell.className = "upsell";
   const uLeft = document.createElement("a");
-  uLeft.href = "https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=extension_shotguard";
+  uLeft.href = "https://287523023qq-hue.github.io/ai-cinematic-skills/#showcase";
   uLeft.target = "_blank";
-  uLeft.textContent = "4合1工作室套件 ($9.99 · 省33%)";
+  uLeft.textContent = "成片示例 & 在线 4合1 工作台";
   const uRight = document.createElement("a");
   uRight.href = "https://287523023qq-hue.github.io/ai-cinematic-skills/#custom-service";
   uRight.target = "_blank";

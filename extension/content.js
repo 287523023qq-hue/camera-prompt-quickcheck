@@ -286,9 +286,9 @@
   const upsell = document.createElement("div");
   upsell.className = "upsell";
   const uLeft = document.createElement("a");
-  uLeft.href = "https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=extension_shotguard";
+  uLeft.href = "https://287523023qq-hue.github.io/ai-cinematic-skills/#showcase";
   uLeft.target = "_blank";
-  uLeft.textContent = "4合1工作室套件 ($9.99 · 省33%)";
+  uLeft.textContent = "成片示例 & 在线 4合1 工作台";
   const uRight = document.createElement("a");
   uRight.href = "https://287523023qq-hue.github.io/ai-cinematic-skills/#custom-service";
   uRight.target = "_blank";
