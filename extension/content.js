@@ -286,13 +286,13 @@
   const upsell = document.createElement("div");
   upsell.className = "upsell";
   const uLeft = document.createElement("a");
-  uLeft.href = "https://287523023qq-hue.github.io/ai-cinematic-skills/#showcase";
+  uLeft.href = "https://287523023qq-hue.github.io/ai-cinematic-skills/camera-movements-library.html";
   uLeft.target = "_blank";
-  uLeft.textContent = "成片示例 & 在线 4合1 工作台";
+  uLeft.textContent = "40+ 电影运镜词库";
   const uRight = document.createElement("a");
-  uRight.href = "https://287523023qq-hue.github.io/ai-cinematic-skills/#custom-service";
+  uRight.href = "https://287523023qq-hue.github.io/ai-cinematic-skills/character-consistency-generator.html";
   uRight.target = "_blank";
-  uRight.textContent = "定制 / 白标合作";
+  uRight.textContent = "角色三视图锁脸工具";
   upsell.appendChild(uLeft);
   upsell.appendChild(uRight);
 

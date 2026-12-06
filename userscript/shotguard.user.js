@@ -1,11 +1,11 @@
 // ==UserScript==
-// @name         ShotGuard — AI Video Prompt Copilot (Kling / Jimeng / Runway / Veo / Sora)
-// @name:zh-CN   ShotGuard — 可灵/即梦/Runway/Veo 防废片运镜体检与一键改写插件
+// @name         ShotGuard — AI Video Prompt Copilot (Kling / Jimeng / Runway / Veo / Sora / Hailuo)
+// @name:zh-CN   ShotGuard — 可灵/即梦/Runway/Veo/海螺 防废片运镜体检与一键改写插件
 // @namespace    https://github.com/287523023qq-hue/camera-prompt-quickcheck
 // @homepageURL  https://287523023qq-hue.github.io/ai-cinematic-skills/
 // @supportURL   https://github.com/287523023qq-hue/camera-prompt-quickcheck/issues
-// @version      1.2.0
-// @description  5ms deterministic camera physics linter (C01-C06) + 1-click safe rewrite directly inside Kling, Jimeng, Runway, Sora, Veo, ChatGPT & Claude.
+// @version      1.3.0
+// @description  5ms deterministic camera physics linter + 1-click safe rewrite directly inside Kling, Jimeng, Runway, Sora, Veo, Hailuo, Wan, PixVerse, ChatGPT & Claude.
 // @author       Guopeng (creator-980)
 // @match        https://app.klingai.com/*
 // @match        https://klingai.com/*
@@ -18,6 +18,11 @@
 // @match        https://sora.chatgpt.com/*
 // @match        https://labs.google/*
 // @match        https://gemini.google.com/*
+// @match        https://hailuoai.video/*
+// @match        https://hailuoai.com/*
+// @match        https://wan.video/*
+// @match        https://app.pixverse.ai/*
+// @match        https://pika.art/*
 // @match        https://chatgpt.com/*
 // @match        https://claude.ai/*
 // @grant        none
@@ -613,13 +618,13 @@
   const upsell = document.createElement("div");
   upsell.className = "upsell";
   const uLeft = document.createElement("a");
-  uLeft.href = "https://287523023qq-hue.github.io/ai-cinematic-skills/#showcase";
+  uLeft.href = "https://287523023qq-hue.github.io/ai-cinematic-skills/camera-movements-library.html";
   uLeft.target = "_blank";
-  uLeft.textContent = "成片示例 & 在线 4合1 工作台";
+  uLeft.textContent = "40+ 电影运镜词库";
   const uRight = document.createElement("a");
-  uRight.href = "https://287523023qq-hue.github.io/ai-cinematic-skills/#custom-service";
+  uRight.href = "https://287523023qq-hue.github.io/ai-cinematic-skills/character-consistency-generator.html";
   uRight.target = "_blank";
-  uRight.textContent = "定制 / 白标合作";
+  uRight.textContent = "角色三视图锁脸工具";
   upsell.appendChild(uLeft);
   upsell.appendChild(uRight);
 
