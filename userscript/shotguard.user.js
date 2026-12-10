@@ -4,7 +4,7 @@
 // @namespace    https://github.com/287523023qq-hue/camera-prompt-quickcheck
 // @homepageURL  https://287523023qq-hue.github.io/ai-cinematic-skills/
 // @supportURL   https://github.com/287523023qq-hue/camera-prompt-quickcheck/issues
-// @version      1.3.0
+// @version      1.4.0
 // @description  5ms deterministic camera physics linter + 1-click safe rewrite directly inside Kling, Jimeng, Runway, Sora, Veo, Hailuo, Wan, PixVerse, ChatGPT & Claude.
 // @author       Guopeng (creator-980)
 // @match        https://app.klingai.com/*

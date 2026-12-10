@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.287523023qq-hue/shotguard-mcp",
+  "title": "ShotGuard — AI Video Camera Prompt Physics",
+  "description": "5ms AI video camera prompt linter, safe rewriter & character lock for Kling, Runway, Sora & Veo.",
+  "version": "1.4.0",
+  "websiteUrl": "https://287523023qq-hue.github.io/ai-cinematic-skills/",
+  "repository": {
+    "url": "https://github.com/287523023qq-hue/camera-prompt-quickcheck",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/287523023qq-hue/camera-prompt-quickcheck/releases/download/v1.4.0/shotguard-mcp-v1.4.0.mcpb",
+      "fileSha256": "4c8f7a4fcb5686d9a68bad9430a605a2253757225de2b0c158fdb8200826bb9f",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}

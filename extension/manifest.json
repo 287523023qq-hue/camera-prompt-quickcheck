@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "ShotGuard — AI Video Prompt Copilot (Kling, Runway, Sora, Veo)",
   "short_name": "ShotGuard",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Catch camera drift, 2D zoom traps & multi-axis bugs in Kling, Jimeng, Runway, Sora, Veo & Hailuo prompts—with 1-click safe rewrite.",
   "homepage_url": "https://287523023qq-hue.github.io/ai-cinematic-skills/",
   "icons": {

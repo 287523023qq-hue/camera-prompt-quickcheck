@@ -1,19 +1,40 @@
-# Camera Prompt QuickCheck (Free Agensi Skill)
+# ShotGuard — AI Video Camera Prompt Linter, MCP Server & Browser Copilot
 
-> Instant deterministic pre-flight linter for AI video prompts (Runway Gen-4, Kling 2.6, Sora 2, Veo 3, Seedance). Zero API dependencies, pure Python stdlib.
+> 5ms deterministic pre-flight camera physics linter (`C01–C10`), 1-click safe Motion Contract rewriter, 30+ bilingual cinema camera templates, and character consistency generator for **Kling AI, Jimeng/Dreamina, Runway Gen-4, Sora, Google Veo 3 & Hailuo**. Zero external dependencies, 100% local.
 
+[![Live Web Studio](https://img.shields.io/badge/Live_Web_Studio-Free_Online_Tool-10b981?style=flat-square)](https://287523023qq-hue.github.io/ai-cinematic-skills/)
+[![MCP Server](https://img.shields.io/badge/MCP_Server-v1.4.0_Stdio-2563eb?style=flat-square)](#mcp-server-setup-claude-desktop--cursor--claude-code)
 [![Upstream](https://img.shields.io/badge/claude--skills_v2.14.15-Contributor-6366f1?style=flat-square)](https://github.com/alirezarezvani/claude-skills/releases/tag/v2.14.15)
-[![Agensi](https://img.shields.io/badge/Agensi-Free_Skill_Live-10b981?style=flat-square)](https://www.agensi.io/r/CREATOR980D20B?to=/skills/camera-prompt-quickcheck&utm_source=github_quickcheck)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 
-Stop burning $0.50–$2.00 per failed generation clip because `"zoom in dramatically cinematic"` causes background rubber-banding or horizon drift.
+Stop burning credits on failed AI video clips caused by raw `"zoom in"` 2D cropping, competing camera axes, or missing start/end locks.
 
-> **Install Chrome Copilot (`ShotGuard`) or Tampermonkey Script (no Python/CLI needed):**
-> Works directly inside **Kling (`klingai.com`), Jimeng (`jimeng.jianying.com`), Runway, Sora, Veo/Gemini & ChatGPT** — audits your prompt live and injects a `100/100` safe rewrite with 1 click:
-> - **Chrome / Edge Extension (`.zip`)**: [Download `shotguard-chrome-extension.zip` (Releases)](https://github.com/287523023qq-hue/camera-prompt-quickcheck/releases/latest)
-> - **1-Click Tampermonkey Userscript**: [`userscript/shotguard.user.js`](https://raw.githubusercontent.com/287523023qq-hue/camera-prompt-quickcheck/main/userscript/shotguard.user.js)
-> - **Install free on Agensi (Agent Skill):** **[Camera Prompt QuickCheck on Agensi →](https://www.agensi.io/r/CREATOR980D20B?to=/skills/camera-prompt-quickcheck&utm_source=github_quickcheck)**
-> - **Try it live in your browser (zero install):** **[Interactive Camera Prompt QuickCheck Playground →](https://287523023qq-hue.github.io/ai-cinematic-skills/#quickcheck)**
+- **Try Free Online (No Signup, EN / 中文)**: [ShotGuard Global Web Studio](https://287523023qq-hue.github.io/ai-cinematic-skills/) · [即梦/可灵中文版](https://287523023qq-hue.github.io/ai-cinematic-skills/jimeng-zh.html) · [30+ Camera Prompts Library](https://287523023qq-hue.github.io/ai-cinematic-skills/camera-movements-library.html) · [Character Lock Generator](https://287523023qq-hue.github.io/ai-cinematic-skills/character-consistency-generator.html)
+- **Browser Extension v1.4 (Chrome / Edge / Firefox / Tampermonkey)**: [Install Hub & Releases](https://287523023qq-hue.github.io/ai-cinematic-skills/install.html)
+- **Complete 4-in-1 Pro Agent Skills Suite**: [AI Game & Visual Asset Studio Suite (`$9.99`, Save 33%)](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_quickcheck)
+
+## MCP Server Setup (Claude Desktop / Cursor / Claude Code)
+
+`scripts/mcp_server.py` is a zero-dependency **Model Context Protocol (MCP)** stdio server (pure Python 3 stdlib — no `pip install` needed) exposing 4 tools:
+1. `lint_camera_prompt` — 5ms 10-rule camera physics audit (`C01–C10`)
+2. `rewrite_camera_prompt` — 1-click 6-slot Motion Contract rewrite (`25 → 100/100`)
+3. `search_camera_movements` — search verified bilingual cinema camera contracts
+4. `generate_character_lock_pack` — generate master portrait, 3-view turnaround, 3×3 expression sheet & I2V identity lock prefix
+
+Add to your `claude_desktop_config.json`, Cursor `.cursor/mcp.json`, or Claude Code MCP config:
+
+```json
+{
+  "mcpServers": {
+    "shotguard": {
+      "command": "python3",
+      "args": ["/path/to/camera-prompt-quickcheck/scripts/mcp_server.py"]
+    }
+  }
+}
+```
+
+Or download the self-contained MCP Bundle (`shotguard-mcp-v1.4.0.mcpb`) directly from [GitHub Releases](https://github.com/287523023qq-hue/camera-prompt-quickcheck/releases/latest).
 
 ## What It Catches (`C01`–`C06`)
 
