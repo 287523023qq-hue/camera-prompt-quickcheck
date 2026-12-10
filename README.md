@@ -4,6 +4,7 @@
 
 [![Live Web Studio](https://img.shields.io/badge/Live_Web_Studio-Free_Online_Tool-10b981?style=flat-square)](https://287523023qq-hue.github.io/ai-cinematic-skills/)
 [![MCP Server](https://img.shields.io/badge/MCP_Server-v1.4.0_Stdio-2563eb?style=flat-square)](#mcp-server-setup-claude-desktop--cursor--claude-code)
+[![Glama MCP Server](https://glama.ai/mcp/servers/287523023qq-hue/camera-prompt-quickcheck/badges/score.svg)](https://glama.ai/mcp/servers/287523023qq-hue/camera-prompt-quickcheck)
 [![Upstream](https://img.shields.io/badge/claude--skills_v2.14.15-Contributor-6366f1?style=flat-square)](https://github.com/alirezarezvani/claude-skills/releases/tag/v2.14.15)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
 
@@ -35,6 +36,13 @@ Add to your `claude_desktop_config.json`, Cursor `.cursor/mcp.json`, or Claude C
 ```
 
 Or download the self-contained MCP Bundle (`shotguard-mcp-v1.4.0.mcpb`) directly from [GitHub Releases](https://github.com/287523023qq-hue/camera-prompt-quickcheck/releases/latest).
+
+### Try it on Glama
+
+You can explore the [ShotGuard MCP server listing on Glama](https://glama.ai/mcp/servers/287523023qq-hue/camera-prompt-quickcheck) (part of the [Glama MCP Servers directory](https://glama.ai/mcp/servers)) to:
+
+- browse the server's 4 read-only annotated tools and inspect its quality score
+- test the server online using [MCP Inspector](https://glama.ai/mcp/inspector) before installing locally
 
 ## What It Catches (`C01`–`C06`)
 
