@@ -30,7 +30,7 @@ _MECH_RE = [
     re.compile(r"\bpedestal\s+(?:up|down)\b", re.I),
     re.compile(r"\bcrane\s+(?:up|down)\b", re.I),
     re.compile(r"\borbit(?:s|ing)?\b", re.I),
-    re.compile(r"\barc\s+(?:around|left|right)\b", re.I),
+    re.compile(r"\barc(?:\s+(?:around|left|right))?\b|\b\d+[- ]degree\s+arc\b", re.I),
     re.compile(r"\brack\s+focus\b", re.I),
     re.compile(r"\bstatic\s+(?:camera|shot|tripod|frame)\b", re.I),
     re.compile(r"\blocked[- ]off\s+(?:camera|tripod|shot)\b|\blocked\s+tripod\b", re.I),
@@ -54,22 +54,22 @@ _VAGUE_RE = [
 ]
 
 _ANCHOR_RE = [
-    re.compile(r"\b(?:centered|level\s+horizon|locked\s+horizon|starting\s+from|medium\s+shot|wide\s+shot|close[- ]up|eye[- ]level)\b", re.I),
-    re.compile(r"保持水平|地平线水平|主体居中|居中|起幅|中景|全景|近景|特写|眼平|固定高度"),
+    re.compile(r"\b(?:centered|center\b|level\s+horizon|locked\s+horizon|starting\s+from|medium\s+shot|wide\s+shot|close[- ]up|eye[- ]level|locked\s+tripod)\b", re.I),
+    re.compile(r"保持水平|地平线水平|主体居中|居中|起幅|中景|全景|近景|特写|眼平|固定高度|固定机位"),
 ]
 
 _SETTLE_RE = [
-    re.compile(r"\b(?:settl(?:e|es|ing)|hold(?:s|ing)?\s+steady|come(?:s)?\s+to\s+a\s+rest|easing\s+(?:into|gently)|landing\s+on)\b", re.I),
+    re.compile(r"\b(?:settl(?:e|es|ing)|hold(?:s|ing)?\s+(?:steady|sharp|cleanly)|resting\s+steadily|come(?:s)?\s+to\s+a\s+rest|easing\s+(?:into|gently)|landing\s+on)\b", re.I),
     re.compile(r"落幅|定格|停稳|停住|制动|收束|最终.*清晰"),
 ]
 
 _I2V_LOCK_RE = [
-    re.compile(r"\b(?:preserve|exact\s+character|reference\s+(?:image|frame)|appearance\s+unchanged|consistent)\b", re.I),
-    re.compile(r"保持首帧|参考图|外貌.*不变|人物.*不变|服装.*一致|特征.*一致|保持.*稳定"),
+    re.compile(r"\b(?:preserve|exact\s+(?:character|appearance|product)|reference\s+(?:image|frame)|appearance\s+unchanged|consistent)\b", re.I),
+    re.compile(r"保持首帧|参考图|外貌.*不变|外貌一致|人物.*不变|服装.*一致|特征.*一致|保持.*稳定"),
 ]
 
 _ENV_RESP_RE = [
-    re.compile(r"\b(?:parallax|lighting\s+continuous|background.*rigid|non[- ]flickering|without\s+flicker|bokeh|distortion[- ]free)\b", re.I),
+    re.compile(r"\b(?:parallax|lighting\s+continuous|continuous\s+(?:lighting|background)|background.*rigid|non[- ]flickering|without\s+flicker|bokeh|distortion[- ]free)\b", re.I),
     re.compile(r"视差|背景.*连续|光线.*连续|不闪烁|无跳变|虚化|无变形|不扭曲"),
 ]
 
