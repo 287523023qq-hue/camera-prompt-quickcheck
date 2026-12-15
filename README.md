@@ -10,9 +10,10 @@
 
 Stop burning credits on failed AI video clips caused by raw `"zoom in"` 2D cropping, competing camera axes, or missing start/end locks.
 
-- **Try Free Online (No Signup, EN / 中文)**: [ShotGuard Global Web Studio](https://287523023qq-hue.github.io/ai-cinematic-skills/) · [即梦/可灵中文版](https://287523023qq-hue.github.io/ai-cinematic-skills/jimeng-zh.html) · [30+ Camera Prompts Library](https://287523023qq-hue.github.io/ai-cinematic-skills/camera-movements-library.html) · [Character Lock Generator](https://287523023qq-hue.github.io/ai-cinematic-skills/character-consistency-generator.html)
+- **Try Free Online (No Signup, EN / 中文)**: [ShotGuard Live Studio (Custom Domain)](https://gaoyaguo.eu.cc/shotguard/) · [GitHub Pages Mirror](https://287523023qq-hue.github.io/ai-cinematic-skills/) · [即梦/可灵中文版](https://287523023qq-hue.github.io/ai-cinematic-skills/jimeng-zh.html) · [30+ Camera Prompts Library](https://287523023qq-hue.github.io/ai-cinematic-skills/camera-movements-library.html)
+- **Zero-Install Remote MCP Endpoint (Official MCP Registry: `cc.eu.gaoyaguo/shotguard`)**: `https://gaoyaguo.eu.cc/mcp/shotguard` (Streamable HTTP — connect in 1 click from Claude, Cursor, VS Code, or Windsurf!)
 - **Browser Extension v1.4 (Chrome / Edge / Firefox / Tampermonkey)**: [Install Hub & Releases](https://287523023qq-hue.github.io/ai-cinematic-skills/install.html)
-- **Complete 4-in-1 Pro Agent Skills Suite**: [AI Game & Visual Asset Studio Suite (`$9.99`, Save 33%)](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_quickcheck)
+- **Complete 4-in-1 Pro Agent Skills Suite**: [AI Game & Visual Asset Studio Suite (`$9.99`, Save 41%)](https://www.agensi.io/r/CREATOR980D20B?to=/bundles/ai-game-visual-asset-studio-suite&utm_source=github_quickcheck)
 
 ## MCP Server Setup (Claude Desktop / Cursor / Claude Code)
 
